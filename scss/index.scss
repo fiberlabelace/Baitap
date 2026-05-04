@@ -17,6 +17,7 @@ main{
         .container{
             padding: 80px 160px;
             margin: 50px auto 0;
+            max-width: 1220px;
             background-color: $light-bg;
             display: flex;
             flex-direction: column;
@@ -35,7 +36,7 @@ main{
     }
     .container{
         margin: 50px auto 0;
-        max-width: 1200px;
+        max-width: 1400px;
         .row{
             margin: 50px;
             margin-top: 0px;
